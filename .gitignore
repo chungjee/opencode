@@ -1,0 +1,4 @@
+# Secrets must never be committed
+service.json
+**/service.json
+opencode/service.json
